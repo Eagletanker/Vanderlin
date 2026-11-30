@@ -31815,7 +31815,7 @@
 /turf/open/floor/ruinedwood/turned,
 /area/outdoors/town/roofs)
 "skc" = (
-/obj/structure/water_pipe,
+/obj/structure/boiler,
 /turf/open/floor/metal/alt,
 /area/under/cavewet)
 "ske" = (
