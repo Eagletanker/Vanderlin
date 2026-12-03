@@ -395,14 +395,15 @@
 /datum/status_effect/debuff/revive
 	id = "revive"
 	alert_type = /atom/movable/screen/alert/status_effect/debuff/revive
-	duration = 15 MINUTES
-	effectedstats = list(STAT_STRENGTH = -4, STAT_SPEED = -3, STAT_ENDURANCE = -3, STAT_CONSTITUTION = -4)
+	duration = STATUS_EFFECT_PERMANENT
+	effectedstats = list(STAT_STRENGTH = -4, STAT_SPEED = -3, STAT_ENDURANCE = -5, STAT_CONSTITUTION = -4)
 	tick_interval = STATUS_EFFECT_NO_TICK
+	remove_on_fullheal = TRUE
 
 /atom/movable/screen/alert/status_effect/debuff/revive
 	name = "Revival Sickness"
 	desc = "<span class='warning'>I have returned from oblivion... but the fatigue of death still affects me.</span>\n"
-	icon_state = "muscles"
+	icon_state = "revived"
 
 /datum/status_effect/debuff/chilled
 	id = "chilled"
