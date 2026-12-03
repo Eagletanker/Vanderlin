@@ -38,8 +38,9 @@
 			continue
 		// Check if they're even in our same general locale
 		if(!is_in_zweb(player.z, origin_turf.z))
-			var/area/where_cool_stuff_happens = get_area(origin_turf)
-			var/locname = where_cool_stuff_happens?.name || "Somewhere Else Very Far"
+			var/area/the_place = get_area(origin_turf)
+			// TODO - the `.name` is gonna be very much not what we want, but it's a stop gap till all our areas get proper first_time_text
+			var/locname = the_place?.first_time_text || the_place?.name || "Somewhere Else Very Far"
 
 			//sound played for other players, by fem_tanyl !!!1!!
 			player.playsound_local(get_turf(player), 'sound/items/signalhorn.ogg', 35, FALSE, pressure_affected = FALSE)
