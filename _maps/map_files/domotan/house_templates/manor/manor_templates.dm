@@ -54,3 +54,9 @@
 	mappath = "_maps/map_files/domotan/house_templates/manor/squire_quarters_4x4.dmm"
 	width = 4
 	height = 4
+
+/datum/map_template/heir_tower
+	name = "Heir Tower"
+	mappath = "_maps/map_files/domotan/house_templates/manor/heir_tower.dmm"
+	width = 9
+	height = 9
