@@ -1143,6 +1143,8 @@
 		regenerate_organs()
 		var/obj/item/organ/brain/B = getorgan(/obj/item/organ/brain)
 		B?.brain_death = FALSE
+		for(var/obj/item/organ/organs as anything in internal_organs)
+			organs.set_germ_level(0)
 
 	if(heal_flags & HEAL_TRAUMAS)
 		cure_all_traumas(TRAUMA_RESILIENCE_MAGIC)
