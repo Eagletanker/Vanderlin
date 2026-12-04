@@ -472,43 +472,6 @@
 	grass_replenish_loot()
 	pixel_x += rand(-3,3)
 
-// bush crossing
-/obj/structure/flora/grass/bush/Crossed(atom/movable/AM)
-	. = ..()
-	if(!isliving(AM))
-		return
-
-	var/mob/living/L = AM
-	L.Immobilize(1 SECONDS)
-
-	if(L.m_intent == MOVE_INTENT_RUN)
-		L.visible_message(span_warning("[L] crashes into \a [src]!"), span_danger("I run into \a [src]."))
-		log_combat(L, src, "ran into")
-	else if(L.currently_z_moving)
-		L.visible_message(span_warning("[L] falls onto \a [src]!"), span_danger("I fall onto \a [src]."))
-		log_combat(L, src, "ran into")
-	else
-		to_chat(L, span_warning("I get stuck in \a [src]."))
-
-	if(!ishuman(L))
-		return
-
-	var/mob/living/carbon/human/H = L
-	var/was_hard_collision = (H.m_intent == MOVE_INTENT_RUN || H.throwing || H.currently_z_moving || HAS_TRAIT(H, TRAIT_STUMBLE))
-	if(!was_hard_collision)
-		return
-	var/obj/item/bodypart/BP = pick(H.bodyparts)
-	BP.receive_damage(10)
-	to_chat(H, span_warning("A thorn [pick("slices","cuts","nicks")] my [BP.name]."))
-	if(HAS_TRAIT(src, TRAIT_PIERCEIMMUNE))
-		return
-	var/obj/item/natural/thorn/TH = new(src.loc)
-	BP.add_embedded_object(TH, silent = TRUE)
-	to_chat(H, span_danger("\A [TH] impales my [BP.name]."))
-	if(H.can_feel_pain())
-		H.emote("painscream")
-		L.Stun(3 SECONDS) //that fucking hurt
-
 /obj/structure/flora/grass/bush/wall
 	name = "great bush"
 	desc = "A bush, this one's roots are too thick and block the way."
