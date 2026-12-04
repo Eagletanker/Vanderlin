@@ -1032,3 +1032,31 @@
 	)
 	supports_directions = TRUE
 	craftdiff = 2
+
+/datum/blueprint_recipe/carpentry/wooden_coat_rack
+	name = "standing wooden coat rack"
+	desc = "Put your coat on this. Or your hat. Or your sword. It depends on who is paying attention."
+	result_type = /obj/structure/rack/coat
+	required_materials = list(
+		/obj/item/natural/wood/plank = 2,
+	)
+	craftdiff = 2
+
+/datum/blueprint_recipe/carpentry/wooden_wall_rack
+	name = "wooden wall hooks"
+	desc = "Mighty hooks, ready to hold things, usually of the clothing variety."
+	result_type = /obj/structure/rack/wall_hanger
+	required_materials = list(
+		/obj/item/natural/wood/plank = 2,
+	)
+	craftdiff = 2
+
+/datum/blueprint_recipe/carpentry/wooden_wall_rack_small
+	name = "small wooden wall hooks"
+	desc = "More compact hooks for hanging things on a wall."
+	result_type = /obj/structure/rack/wall_hanger/small
+	required_materials = list(
+		/obj/item/natural/wood/plank = 1,
+	)
+	craftdiff = 1
+	supports_directions = TRUE
