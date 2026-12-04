@@ -250,3 +250,12 @@
 		/obj/item/gear/metal = 1,
 	)
 	craftdiff = 3
+
+/datum/blueprint_recipe/engineering/iron_coat_rack
+	name = "iron coat rack"
+	desc = "Put your coat on this. Or your hat. Or your sword. It depends on who is paying attention."
+	result_type = /obj/structure/rack/coat/iron
+	required_materials = list(
+		/obj/item/ingot/iron = 1,
+	)
+	craftdiff = 1
