@@ -751,11 +751,9 @@
 "SQ" = (
 /obj/structure/fluff/clutter/books,
 /obj/structure/table/wood/fancy/blue,
-/obj/item/clothing/face/cigarette,
-/obj/item/clothing/face/cigarette{
-	pixel_y = -5
-	},
 /obj/item/key/heir,
+/obj/item/clothing/face/cigarette/rollie/nicotine,
+/obj/item/clothing/face/cigarette/rollie/nicotine,
 /turf/open/floor/ruinedwood/spiral,
 /area/indoors/town/keep/heir)
 "SX" = (
