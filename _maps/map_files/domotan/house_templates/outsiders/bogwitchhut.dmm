@@ -344,6 +344,9 @@
 /obj/item/essence_vial,
 /obj/item/essence_node_jar,
 /obj/item/essence_connector,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 8
+	},
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "rY" = (
@@ -542,10 +545,7 @@
 /turf/open/floor/dirt,
 /area/outdoors/bog/witch)
 "DB" = (
-/obj/structure/fluff/railing/tall/retaining{
-	dir = 10
-	},
-/obj/effect/decal/cleanable/dirt/dust,
+/obj/machinery/essence/research_matrix,
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "El" = (
@@ -670,7 +670,9 @@
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "JV" = (
-/obj/structure/fluff/railing/tall/retaining,
+/obj/structure/fluff/railing/tall/retaining{
+	dir = 10
+	},
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
 "Kq" = (
@@ -829,9 +831,6 @@
 /turf/open/floor/dirt,
 /area/outdoors/bog/witch)
 "RQ" = (
-/obj/structure/fluff/railing/tall/retaining{
-	dir = 8
-	},
 /obj/structure/closet/crate/chest/old_crate,
 /obj/item/reagent_containers/glass/bottle,
 /obj/item/reagent_containers/glass/bottle,
@@ -847,10 +846,6 @@
 /obj/item/reagent_containers/glass/bottle/vial,
 /obj/item/reagent_containers/glass/bottle/vial,
 /obj/item/reagent_containers/glass/bottle/vial,
-/obj/item/paper/apothecary,
-/obj/item/paper/apothecary,
-/obj/item/paper/apothecary,
-/obj/item/paper/apothecary,
 /obj/item/natural/feather,
 /turf/open/floor/hexstone,
 /area/indoors/shelter/bog/witch)
@@ -1191,7 +1186,7 @@ fy
 Kq
 Nv
 JV
-IU
+qY
 NI
 "}
 (10,1,1) = {"
@@ -1210,7 +1205,7 @@ BJ
 NI
 NI
 XM
-DB
+wW
 RQ
 NI
 "}
@@ -1452,7 +1447,7 @@ NI
 wW
 Nv
 wW
-go
+DB
 NI
 "}
 (8,1,2) = {"
@@ -1489,7 +1484,7 @@ WF
 BJ
 BJ
 NI
-qY
+go
 Nv
 Nv
 mw
