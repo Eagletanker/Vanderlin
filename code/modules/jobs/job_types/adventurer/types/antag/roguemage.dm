@@ -79,7 +79,7 @@
 		spawned.adjust_form_mastery_points(1)
 
 	if(prob(1))
-		spawned.cmode_music = 'sound/music/cmode/antag/combat_evilwizard.ogg'
+		spawned.cmode_music = 'sound/music/cmode/antag/CombatRogueMage.ogg' //plays APAB at a one percent chance
 
 /datum/job/advclass/bandit/roguemage/on_roundstart(mob/living/spawned, client/player_client)
 	. = ..()
