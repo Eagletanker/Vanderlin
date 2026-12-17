@@ -46,7 +46,7 @@
 	belt = /obj/item/storage/belt/leather/mercenary/black
 	armor = /obj/item/clothing/armor/gambeson
 	backl = /obj/item/storage/backpack/satchel
-	backr = /obj/item/weapon/polearm/assegai_steel
+	backr = /obj/item/weapon/polearm/spear/assegai/steel
 	beltr = /obj/item/weapon/sword/kaskara/iron
 	beltl = /obj/item/weapon/knife/dagger/steel/njora
 	shirt = /obj/item/clothing/armor/chainmail/iron
