@@ -59,7 +59,7 @@
 	Show those fools in the town what REAL magic looks like."
 	outfit = /datum/outfit/bandit/roguemage
 	category_tags = list(CTAG_BANDIT)
-	cmode_music = 'sound/music/cmode/antag/CombatSorcerer.ogg'
+	cmode_music = 'sound/music/cmode/adventurer/CombatSorcerer.ogg'
 	exp_types_granted = list(EXP_TYPE_COMBAT, EXP_TYPE_MAGICK)
 	magic_user = TRUE
 	form_points = 10
